@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Senior Platform & DevOps Engineer · AWS · AI-assisted operations</b><br/>
-  I build cloud platforms that scale on their own, and I use AI agents to run them.
+  Helping teams build self-scaling, self-healing platforms, so developers ship in minutes and AI agents do the digging at 3 a.m.
 </p>
 
 <p align="center">
