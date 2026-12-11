@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Waseem 👋</h1>
 
 <p align="center">
-  <b>Platform & DevOps Engineer · AWS · AI-assisted operations</b><br/>
+  <b>Senior Platform & DevOps Engineer · AWS · AI-assisted operations</b><br/>
   I build cloud platforms that scale on their own, and I use AI agents to run them.
 </p>
 
